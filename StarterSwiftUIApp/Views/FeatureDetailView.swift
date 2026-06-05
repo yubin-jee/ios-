@@ -8,6 +8,17 @@ struct FeatureDetailView: View {
             VStack(alignment: .leading, spacing: 24) {
                 header
 
+                if feature.id == "overview" {
+                    Button {
+                    } label: {
+                        Label("Red Button", systemImage: "circle.fill")
+                            .frame(maxWidth: .infinity)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .controlSize(.large)
+                    .tint(.red)
+                }
+
                 VStack(alignment: .leading, spacing: 12) {
                     Text("Next steps")
                         .font(.headline)

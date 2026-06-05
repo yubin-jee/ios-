@@ -13,7 +13,7 @@ The script uses these defaults:
 - Project: `StarterSwiftUIApp.xcodeproj`
 - Scheme: `StarterSwiftUIApp`
 - Configuration: `Debug`
-- Simulator: `iPhone 16`
+- Simulator: `iPhone 17 Pro`
 - Bundle ID: `com.example.starterswiftuiapp`
 
 Override any value with an environment variable:
@@ -28,3 +28,5 @@ If `xcodebuild` reports that the active developer directory is Command Line Tool
 sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
 export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer
 ```
+
+The build script also auto-selects `/Applications/Xcode.app/Contents/Developer` when Xcode exists there and the active developer directory cannot run `xcodebuild`.
